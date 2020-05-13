@@ -7,6 +7,9 @@ Quand on clique sur consulter, ceci apparait.
 L'utilisateur peut effectuer un versement, un retrait ou un virement d'un montant vers un autre compte.
 ![](https://github.com/AboubakarAhamada/Gestion-des-Comptes-Bancaires/blob/master/consulter_et%20_operation.png)
 
+# Interface pour ajouter un nouveau compte 
+![java comores](https://github.com/AboubakarAhamada/Gestion-des-Comptes-Bancaires/blob/master/ajoutClient.png)
+
 # Pagination 💯 
 Les opérations d'un compte sont affichées dans des pages. Par défaut on a affiche 5 opérations
 par page. L'utilisateur peut naviguer entre les pages.
